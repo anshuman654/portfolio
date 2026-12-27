@@ -239,7 +239,7 @@ nav{gap:4px 11px}h1{margin-top:8px}.who{flex:0 0 100%;gap:14px}footer{grid-templ
 <svg viewBox="0 0 285 270"><text x="0" y="266" font-family="Fraunces,Georgia,serif" font-weight="600" font-size="376" textLength="285" lengthAdjust="spacingAndGlyphs" fill="currentColor">K</text></svg>
 </div>
 <div class="sw" role="group" aria-label="Choose which side to see"><button data-s="both" aria-pressed="true">Both</button><button data-s="tech" aria-pressed="false">AI and tech</button><button data-s="pm" aria-pressed="false">AI product</button></div>
-<div class="say"><p id="intro">After 18 months as a software engineer at GX Group, I'm doing the PGP in Applied AI &amp; Agentic Systems at Masters' Union.</p><a class="btn" href="#github">See my projects</a><button class="btn alt" id="more">Drop more tools</button></div>
+<div class="say"><p id="intro">After 18 months as a software engineer at GX Group, I'm doing the PGP in Applied AI &amp; Agentic Systems at Masters' Union.</p><a class="btn" href="#github">See my projects</a></div>
 <div id="pit" aria-hidden="true"></div>
 </header>
 
@@ -440,11 +440,10 @@ if(M){
   for(let i=0;i<n;i++)drop(i,W*(.08+.84*((i*.382)%1)),-80-i*110);
   if(calm){for(let i=0;i<500;i++)M.Engine.update(eng,16);place()}
   new ResizeObserver(()=>{if(hero.clientWidth!==W||hero.clientHeight!==H){box();place()}}).observe(hero);
-}else $('#more').hidden=true;
+}
 let count=20;
 const settle=()=>{if(calm){for(let i=0;i<400;i++)M.Engine.update(eng,16);place()}};
 const rain=n=>{const v=document.body.dataset.v,ok=kinds.map((d,i)=>i).filter(i=>v==='both'||kinds[i].k===v);for(let i=0;i<n;i++)drop(ok[count++%ok.length],W*(.15+Math.random()*.7),-60-i*70);settle()};
-$('#more').onclick=()=>rain(5);
 
 // The two sides. Links ending in #tech or #pm open on that side
 const sides={
